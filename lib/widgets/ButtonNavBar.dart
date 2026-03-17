@@ -28,8 +28,8 @@ class _ButtonNavBarState extends State<ButtonNavBar> {
 
   @override
   Widget build(BuildContext context) {
-    return SafeArea(
-      child: Scaffold(
+    return  
+       Scaffold(
         body: screens[_selectedIndex],
         bottomNavigationBar: ClipRRect(
           borderRadius: const BorderRadius.only(
@@ -61,7 +61,7 @@ class _ButtonNavBarState extends State<ButtonNavBar> {
             ],
           ),
         ),
-      ),
-    );
+      )
+    ;
   }
 }
